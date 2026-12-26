@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Arulmozhi K
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=0A66C2&width=500&lines=Machine+Learning+and+AI;Aspiring+Data+Scientist;Aspiring+ML+%2F+AI+Engineer)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=0A66C2&width=500&lines=AI+%2F+ML+Engineer;Building+ML+and+AI+Systems;Open+to+Opportunities)
 
 **Computer Science undergrad at SVCE (2024–2028)**
 
